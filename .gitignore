@@ -1,0 +1,19 @@
+# Personal data: never commit (CV, contact details, salary answers, preferences)
+profile/*
+!profile/README.md
+!profile/cv/
+profile/cv/*
+!profile/cv/.gitkeep
+
+# Generated applications and tracker
+applications/*
+!applications/.gitkeep
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/settings.local.json

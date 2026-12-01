@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover Letter — {{NAME}} — {{COMPANY}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --navy: {{HEADER_COLOR}}; --accent: {{ACCENT_COLOR}}; --text: #2d2d2d; --muted: #6b7280; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--text);
+         font-size: 10.5pt; line-height: 1.55; background: #fff;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; min-height: 297mm; display: flex; flex-direction: column; }
+  header { background: var(--navy); color: #fff; padding: 14mm 18mm 9mm; }
+  header h1 { margin: 0; font-size: 26pt; font-weight: 700; letter-spacing: .2px; }
+  header .title { color: #cfe0f5; font-weight: 500; margin-top: 2mm; font-size: 11pt; }
+  header .contact { margin-top: 3mm; font-size: 9pt; color: #dbe3ee; }
+  header .contact span + span::before { content: "·"; margin: 0 2.5mm; color: var(--accent); }
+  .bar { height: 2.2mm; background: var(--accent); }
+  main { padding: 12mm 18mm 14mm; flex: 1; }
+  .meta { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8mm; }
+  .recipient { font-size: 10pt; }
+  .recipient strong { display: block; font-size: 10.5pt; }
+  .date { color: var(--muted); font-size: 9.5pt; white-space: nowrap; }
+  .re { font-weight: 600; color: var(--navy); margin-bottom: 6mm;
+        border-left: 3px solid var(--accent); padding-left: 3mm; }
+  p { margin: 0 0 4mm; }
+  ul { margin: 0 0 4mm; padding-left: 5mm; }
+  li { margin-bottom: 1.5mm; }
+  li::marker { color: var(--accent); }
+  .sign { margin-top: 7mm; }
+  .sign .name { font-weight: 700; color: var(--navy); font-size: 11pt; }
+  .sign .sub { color: var(--muted); font-size: 9pt; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>{{NAME}}</h1>
+    <div class="title">{{HEADLINE}}</div>
+    <div class="contact">{{CONTACT_SPANS}}</div>
+  </header>
+  <div class="bar"></div>
+  <main>
+    <div class="meta">
+      <div class="recipient">
+        <strong>{{HIRING_MANAGER}}</strong>
+        {{COMPANY}}{{COMPANY_LOCATION_LINE}}
+      </div>
+      <div class="date">{{DATE}}</div>
+    </div>
+    <div class="re">Re: {{ROLE_TITLE}}</div>
+
+    {{BODY_HTML}}
+
+    <div class="sign">
+      <p>{{LETTER_CLOSING}}</p>
+      <div class="name">{{NAME}}</div>
+      <div class="sub">{{HEADLINE}}</div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

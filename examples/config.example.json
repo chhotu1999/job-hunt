@@ -1,0 +1,37 @@
+{
+  "name": "Sam Taylor",
+  "email": "sam.taylor@example.com",
+  "phone": "+91 98765 43210",
+  "location": "Bengaluru, India",
+  "linkedin": "linkedin.com/in/sam-taylor-example",
+  "website": "",
+  "timezone": "UTC+05:30",
+
+  "default_headline": "Backend Developer · Python & Django · PostgreSQL",
+  "signature_title": "Backend Developer",
+
+  "cv_pdf": "profile/cv/CV.pdf",
+
+  "auto_send": {
+    "enabled": false,
+    "min_score": 85,
+    "ask_min_score": 70
+  },
+
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "username": "",
+    "from_address": "",
+    "password_env": "JOB_HUNT_SMTP_PASSWORD"
+  },
+  "bcc_self": true,
+
+  "cover_letter": {
+    "header_color": "#2b3445",
+    "accent_color": "#4a90d9",
+    "closing": "Sincerely,"
+  },
+
+  "browser_path": ""
+}
